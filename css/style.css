@@ -1,0 +1,50 @@
+
+
+
+
+
+/* p, h block elemnt. In block element we can use margin padding*/
+p{
+    background-color: blue;
+    
+    width: 50%;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+/* span inline element. For span element  margin is not works only for top and bottom and width also not works */
+span{
+    background-color: blueviolet;
+   
+    width: 50%;
+     margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+/* inline block means it will working as both inline as well as block */
+h5{
+    background-color: blanchedalmond;
+    display: inline-block;
+     margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+   
+}
